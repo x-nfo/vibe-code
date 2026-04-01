@@ -1,0 +1,18 @@
+Buatkan issue.md, berisi planning untuk membuat project vibe coding untuk membuat ini:
+
+Buat Project baru di project ini
+
+Munggunakan Node js
+
+Menggunakan depedency:
+- express
+- mysql
+- ejs
+- tailwindcss
+
+
+Jangan terlalu low level atau detail
+
+Cukup instuksikan secara high level
+
+Nanti documen planning na akan digunakan oleh programmer atau model yang lebih murah uantuk diimplementasikan
